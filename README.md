@@ -62,13 +62,15 @@ A web app with two sides: one for the managers who run the houses and one for th
 
 ### Manager
 
-**Dashboard.** Beds filled, collections for the cycle, late payers, what's waiting for confirmation, a floor map preview and a six-month income chart.
+The manager screens are shown in dark mode. Light mode and "same as this device" are one tap away in Settings.
 
-<img src="docs/screenshots/manager-dashboard.png" alt="Manager dashboard" width="100%">
+**Dashboard.** Beds filled, collections for the cycle, late payers, what's waiting for confirmation, the floor map, upcoming moves and recent activity.
 
-**Room assignment.** New sign-ups on the left; drag one onto a free bed on the floor plan.
+<img src="docs/screenshots/manager-dashboard.png" alt="Manager dashboard in dark mode" width="100%">
 
-<img src="docs/screenshots/manager-rooms.png" alt="Assign rooms floor plan" width="100%">
+**Room assignment.** Officers waiting for a bed on the left; drag one onto a free bed in a room.
+
+<img src="docs/screenshots/manager-rooms.png" alt="Assign rooms" width="100%">
 
 <table>
   <tr>
@@ -76,8 +78,32 @@ A web app with two sides: one for the managers who run the houses and one for th
     <td width="50%"><b>Approvals</b> for new sign-ups and badge claims<br><br><img src="docs/screenshots/manager-approvals.png" alt="Approvals"></td>
   </tr>
   <tr>
-    <td width="50%"><b>Payment confirmation</b>: confirm or reject GCash receipts and cash payments<br><br><img src="docs/screenshots/manager-payment-confirmation.png" alt="Payment confirmation"></td>
+    <td width="50%"><b>Payment confirmation</b>: check the GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/manager-payment-confirmation.png" alt="Payment confirmation"></td>
     <td width="50%"><b>Payment history</b> by month<br><br><img src="docs/screenshots/manager-payment-history.png" alt="Payment history"></td>
+  </tr>
+</table>
+
+**Audit log.** Every change an administrator made, to whom and when, searchable and filterable by month.
+
+<img src="docs/screenshots/manager-audit-log.png" alt="Audit log" width="100%">
+
+**Settings.** Your name, appearance (light, dark or system), the monthly rate, the reminder messages with a live preview, and who else can manage the house.
+
+<img src="docs/screenshots/manager-settings.png" alt="Settings" width="100%">
+
+**Light mode.** The same dashboard in light.
+
+<img src="docs/screenshots/manager-dashboard-light.png" alt="Manager dashboard in light mode" width="100%">
+
+### Manager on a phone
+
+The manager app works on a phone too: stacked cards, a Menu button for the sections, and a sheet for picking who gets a bed.
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/phone-manager-dashboard.png" alt="Dashboard on a phone"></td>
+    <td width="33%"><img src="docs/screenshots/phone-manager-rooms.png" alt="Assign rooms on a phone"></td>
+    <td width="33%"><img src="docs/screenshots/phone-manager-audit-log.png" alt="Audit log on a phone"></td>
   </tr>
 </table>
 
