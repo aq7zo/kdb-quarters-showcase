@@ -58,7 +58,7 @@ A web app with two sides: one for the managers who run the houses and one for th
 
 **Sign-in.** Managers and officers sign in with Google.
 
-<img src="docs/screenshots/login.png" alt="Sign-in screen with Continue with Google" width="100%">
+<img src="docs/screenshots/login-1600.png" alt="Sign-in screen with Continue with Google" width="100%">
 
 ### Manager
 
@@ -66,7 +66,7 @@ The manager screens are shown in dark mode. Light mode and "same as this device"
 
 **Dashboard.** Beds filled, collections for the cycle, late payers, what's waiting for confirmation, the floor map, upcoming moves and recent activity.
 
-<img src="docs/screenshots/manager-dashboard.png" alt="Manager dashboard in dark mode" width="100%">
+<img src="docs/screenshots/manager-dashboard-1610.png" alt="Manager dashboard in dark mode" width="100%">
 
 **Room assignment.** Officers waiting for a bed on the left; drag one onto a free bed in a room. On a wide screen the right column lists the moves coming up in the next 30 days, and shows the picked officer, the rooms that fit and the confirm step.
 
@@ -74,26 +74,26 @@ The manager screens are shown in dark mode. Light mode and "same as this device"
 
 <table>
   <tr>
-    <td width="50%"><b>Occupants</b>, with filters for late payers, pending and moved out<br><br><img src="docs/screenshots/manager-occupants.png" alt="Occupants list"></td>
-    <td width="50%"><b>Approvals</b> for new sign-ups and badge claims<br><br><img src="docs/screenshots/manager-approvals.png" alt="Approvals"></td>
+    <td width="50%"><b>Occupants</b>, with filters for late payers, pending and moved out<br><br><img src="docs/screenshots/manager-occupants-1600.png" alt="Occupants list"></td>
+    <td width="50%"><b>Approvals</b> for new sign-ups and badge claims<br><br><img src="docs/screenshots/manager-approvals-1600.png" alt="Approvals"></td>
   </tr>
   <tr>
-    <td width="50%"><b>Payment confirmation</b>: check the GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/manager-payment-confirmation.png" alt="Payment confirmation"></td>
-    <td width="50%"><b>Payment history</b> by month<br><br><img src="docs/screenshots/manager-payment-history.png" alt="Payment history"></td>
+    <td width="50%"><b>Payment confirmation</b>: check the GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/manager-payment-confirmation-1600.png" alt="Payment confirmation"></td>
+    <td width="50%"><b>Payment history</b> by month<br><br><img src="docs/screenshots/manager-payment-history-1600.png" alt="Payment history"></td>
   </tr>
 </table>
 
 **Audit log.** Every change an administrator made, to whom and when, searchable and filterable by month.
 
-<img src="docs/screenshots/manager-audit-log.png" alt="Audit log" width="100%">
+<img src="docs/screenshots/manager-audit-log-1600.png" alt="Audit log" width="100%">
 
 **Settings.** Your name, appearance (light, dark or system), the monthly rate, the reminder messages with a live preview, and who else can manage the house.
 
-<img src="docs/screenshots/manager-settings.png" alt="Settings" width="100%">
+<img src="docs/screenshots/manager-settings-1600.png" alt="Settings" width="100%">
 
 **Light mode.** The same dashboard in light.
 
-<img src="docs/screenshots/manager-dashboard-light.png" alt="Manager dashboard in light mode" width="100%">
+<img src="docs/screenshots/manager-dashboard-light-1610.png" alt="Manager dashboard in light mode" width="100%">
 
 ### Manager on a phone
 
