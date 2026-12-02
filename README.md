@@ -68,7 +68,7 @@ The manager screens are shown in dark mode. Light mode and "same as this device"
 
 <img src="docs/screenshots/manager-dashboard.png" alt="Manager dashboard in dark mode" width="100%">
 
-**Room assignment.** Officers waiting for a bed on the left; drag one onto a free bed in a room.
+**Room assignment.** Officers waiting for a bed on the left; drag one onto a free bed in a room. On a wide screen the right column lists the moves coming up in the next 30 days, and shows the picked officer, the rooms that fit and the confirm step.
 
 <img src="docs/screenshots/manager-rooms.png" alt="Assign rooms" width="100%">
 
