@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/kdb-logo.svg" alt="KDB Property Management" width="120">
+<img src="docs/images/kdb-mark-blue.svg" alt="KDB Property Management" width="120">
 
 # KDB Quarters
 
@@ -25,7 +25,7 @@
 KDB Property Management rents 58 beds across two staff houses to Philippine National Police officers. Managers tracked every stay and payment in a paper notebook and confirmed payments in a Viber thread.
 
 - **Managers calculated rent by hand.** Officers pay in advance, either weekly, every half month or monthly. An officer who moves in mid-period owes a prorated amount.
-- **No single place showed free beds or late payers.** To find either, managers paged through the notebook and scrolled through the thread.
+- **Managers had to track free beds and late payers manually.** To find either, they paged through the notebook, asked the officers themselves and scrolled through chat threads.
 - **Receipts weren't linked to charges.** Officers sent GCash receipts to the thread as screenshots. Nothing recorded which charge a screenshot paid for.
 
 ## The solution
@@ -35,7 +35,7 @@ KDB Quarters is a web app with two sides. Managers use one to run the houses, an
 **For managers**
 
 - **Dashboard.** It shows beds filled, the amount collected against the amount expected for the current period, late payers, and the receipts and sign-ups waiting for a manager. It also lists the moves in the next 14 days and charts collections for the last six months. Clicking a month shows its breakdown.
-- **Room assignment.** A manager drags an officer onto a room with a free bed, or picks both from a list on a phone. The app checks capacity and occupancy rules during the drag and previews the first charge before the manager confirms. Undo reverses the assignment.
+- **Room assignment.** A manager drags an officer onto a room with a free bed, or picks both from a list on a phone. The app checks capacity and occupancy rules during the drag and previews the first charge before the manager confirms.
 - **Moves and switches.** A manager drags a housed officer to another room, or onto another officer to swap their rooms. Billing continues at the new room's rate.
 - **Payments.** Managers confirm GCash receipts or reject them with a reason. They also record cash payments and browse the history by month.
 - **Late payers.** The Remind button opens Viber or SMS with the message already written. Managers can also keep dated notes on each occupant.
@@ -97,7 +97,7 @@ These screenshots use dark mode. In Settings, managers can switch to light mode 
 
 ### Manager on a phone
 
-On a phone, tables become stacked cards. A Menu button opens the other sections, and a sheet lists the officers waiting for a bed.
+On a phone, tables become stacked cards. A Menu button opens the other sections, including the sign-ups to approve, the officers waiting for a bed and the payments to confirm.
 
 <table>
   <tr>
@@ -109,13 +109,14 @@ On a phone, tables become stacked cards. A Menu button opens the other sections,
 
 ### Officer
 
-The officer side is designed for phones. These screens show the next payment, the payment history, and the profile with room and stay details.
+The officer side is designed for phones. These screens show the next payment, the payment history, and the profile with room and stay details. The last one is the home screen in light mode, which officers can turn on in their profile.
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/screenshots/mobile-officer-home.png" alt="Officer home"></td>
-    <td width="33%"><img src="docs/screenshots/mobile-officer-history.png" alt="Officer payment history"></td>
-    <td width="33%"><img src="docs/screenshots/mobile-officer-profile.png" alt="Officer profile"></td>
+    <td width="25%"><img src="docs/screenshots/mobile-officer-home.png" alt="Officer home"></td>
+    <td width="25%"><img src="docs/screenshots/mobile-officer-history.png" alt="Officer payment history"></td>
+    <td width="25%"><img src="docs/screenshots/mobile-officer-profile.png" alt="Officer profile"></td>
+    <td width="25%"><img src="docs/screenshots/mobile-officer-home-light.png" alt="Officer home in light mode"></td>
   </tr>
 </table>
 
