@@ -58,42 +58,42 @@ A web app with two sides: one for the managers who run the houses and one for th
 
 **Sign-in.** Managers and officers sign in with Google.
 
-<img src="docs/screenshots/login-1600.png" alt="Sign-in screen with Continue with Google" width="100%">
+<img src="docs/screenshots/desktop-login.png" alt="Sign-in screen with Continue with Google" width="100%">
 
 ### Manager
 
 The manager screens are shown in dark mode. Light mode and "same as this device" are one tap away in Settings.
 
-**Dashboard.** Beds filled, collections for the cycle, late payers, what's waiting for confirmation, the floor map, upcoming moves and recent activity.
+**Dashboard.** Beds filled, collections for the cycle, late payers, what's waiting for confirmation, the floor map, payment status and announcements.
 
-<img src="docs/screenshots/manager-dashboard-1610.png" alt="Manager dashboard in dark mode" width="100%">
+<img src="docs/screenshots/desktop-dashboard-dark.png" alt="Manager dashboard in dark mode" width="100%">
 
 **Room assignment.** Officers waiting for a bed on the left; drag one onto a free bed in a room. On a wide screen the right column lists the moves coming up in the next 30 days, and shows the picked officer, the rooms that fit and the confirm step.
 
-<img src="docs/screenshots/manager-rooms-1600.png" alt="Assign rooms" width="100%">
+<img src="docs/screenshots/desktop-rooms.png" alt="Assign rooms" width="100%">
 
 <table>
   <tr>
-    <td width="50%"><b>Occupants</b>, with filters for late payers, pending and moved out<br><br><img src="docs/screenshots/manager-occupants-1600.png" alt="Occupants list"></td>
-    <td width="50%"><b>Approvals</b> for new sign-ups and badge claims<br><br><img src="docs/screenshots/manager-approvals-1600.png" alt="Approvals"></td>
+    <td width="50%"><b>Occupants</b>, with filters for late payers, pending and moved out<br><br><img src="docs/screenshots/desktop-occupants.png" alt="Occupants list"></td>
+    <td width="50%"><b>Approvals</b> for new sign-ups and badge claims<br><br><img src="docs/screenshots/desktop-approvals.png" alt="Approvals"></td>
   </tr>
   <tr>
-    <td width="50%"><b>Payment confirmation</b>: check the GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/manager-payment-confirmation-1600.png" alt="Payment confirmation"></td>
-    <td width="50%"><b>Payment history</b> by month<br><br><img src="docs/screenshots/manager-payment-history-1600.png" alt="Payment history"></td>
+    <td width="50%"><b>Payment confirmation</b>: check the GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/desktop-payment-confirmation.png" alt="Payment confirmation"></td>
+    <td width="50%"><b>Payment history</b> by month<br><br><img src="docs/screenshots/desktop-payment-history.png" alt="Payment history"></td>
   </tr>
 </table>
 
-**Audit log.** Every change an administrator made, to whom and when, searchable and filterable by month.
+**Audit log.** Every change a manager made, to whom and when, searchable and filterable by month.
 
-<img src="docs/screenshots/manager-audit-log-1600.png" alt="Audit log" width="100%">
+<img src="docs/screenshots/desktop-audit-log.png" alt="Audit log" width="100%">
 
 **Settings.** Your name, appearance (light, dark or system), the monthly rate, the reminder messages with a live preview, and who else can manage the house.
 
-<img src="docs/screenshots/manager-settings-1600.png" alt="Settings" width="100%">
+<img src="docs/screenshots/desktop-settings.png" alt="Settings" width="100%">
 
 **Light mode.** The same dashboard in light.
 
-<img src="docs/screenshots/manager-dashboard-light-1610.png" alt="Manager dashboard in light mode" width="100%">
+<img src="docs/screenshots/desktop-dashboard-light.png" alt="Manager dashboard in light mode" width="100%">
 
 ### Manager on a phone
 
@@ -101,21 +101,21 @@ The manager app works on a phone too: stacked cards, a Menu button for the secti
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/screenshots/phone-manager-dashboard.png" alt="Dashboard on a phone"></td>
-    <td width="33%"><img src="docs/screenshots/phone-manager-rooms.png" alt="Assign rooms on a phone"></td>
-    <td width="33%"><img src="docs/screenshots/phone-manager-audit-log.png" alt="Audit log on a phone"></td>
+    <td width="33%"><img src="docs/screenshots/mobile-manager-dashboard.png" alt="Dashboard on a phone"></td>
+    <td width="33%"><img src="docs/screenshots/mobile-manager-rooms.png" alt="Assign rooms on a phone"></td>
+    <td width="33%"><img src="docs/screenshots/mobile-manager-audit-log.png" alt="Audit log on a phone"></td>
   </tr>
 </table>
 
 ### Officer
 
-Built for the phone: the next payment with GCash or cash, the payment history, and their room.
+Built for the phone: the next payment with GCash or cash, the payment history, and their profile with room and stay details.
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/screenshots/officer-home-phone.png" alt="Officer home"></td>
-    <td width="33%"><img src="docs/screenshots/officer-history-phone.png" alt="Officer payment history"></td>
-    <td width="33%"><img src="docs/screenshots/officer-room-phone.png" alt="Officer room"></td>
+    <td width="33%"><img src="docs/screenshots/mobile-officer-home.png" alt="Officer home"></td>
+    <td width="33%"><img src="docs/screenshots/mobile-officer-history.png" alt="Officer payment history"></td>
+    <td width="33%"><img src="docs/screenshots/mobile-officer-profile.png" alt="Officer profile"></td>
   </tr>
 </table>
 
