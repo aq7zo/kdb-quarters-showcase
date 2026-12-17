@@ -2,9 +2,9 @@
 
 <img src="docs/images/kdb-mark-blue.svg" alt="KDB Property Management" width="120">
 
-# KDB Quarters
+# KDB Officer Quarters
 
-**Rooms, stays and payments for a staff house, in one app instead of a notebook and a Viber thread**
+**Rooms, stays and payments for officers' quarters, in one app instead of a notebook and a Viber thread**
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)](https://nextjs.org)
 [![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20Auth-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com)
@@ -18,11 +18,11 @@
 </div>
 
 > [!NOTE]
-> KDB Quarters is a **solo project** I built for my family's business, KDB Property Management. The production app and its source code are private. The [live demo](https://kdb-quarters-demo.vercel.app/login/) runs the same screens with made-up people and a fictional floor map. You can sign in to it as a manager or an officer without an account. The [screenshots](#screenshots) below come from the demo, except the sign-in screen, which comes from the production app.
+> KDB Officer Quarters is a **solo project** I built for my family's business, KDB Property Management. The production app and its source code are private. The [live demo](https://kdb-quarters-demo.vercel.app/login/) runs the same screens with made-up people and a fictional floor map. You can sign in to it as a manager or an officer without an account. The [screenshots](#screenshots) below come from the demo, except the sign-in screen, which comes from the production app.
 
 ## The problem
 
-KDB Property Management rents 58 beds across two staff houses to Philippine National Police officers. Managers tracked every stay and payment in a paper notebook and confirmed payments in a Viber thread.
+KDB Property Management rents 58 beds across two officers' quarters to the Philippine National Police. Managers tracked every stay and payment in a paper notebook and confirmed payments in a Viber thread.
 
 - **Managers calculated rent by hand.** Officers pay in advance, either weekly, every half month or monthly. An officer who moves in mid-period owes a prorated amount.
 - **Managers had to track free beds and late payers manually.** To find either, they paged through the notebook, asked the officers themselves and scrolled through chat threads.
@@ -30,7 +30,7 @@ KDB Property Management rents 58 beds across two staff houses to Philippine Nati
 
 ## The solution
 
-KDB Quarters is a web app with two sides. Managers use one to run the houses, and the officers who live there use the other.
+KDB Officer Quarters is a web app with two sides. Managers use one to run the houses, and the officers who live there use the other.
 
 **For managers**
 
@@ -50,7 +50,7 @@ KDB Quarters is a web app with two sides. Managers use one to run the houses, an
 
 ## The results
 
-- One production app replaced the notebook and the Viber thread. It tracks rooms, stays and payments for **58 beds across 2 staff houses**.
+- One production app replaced the notebook and the Viber thread. It tracks rooms, stays and payments for **58 beds across 2 officers' quarters**.
 - **Managers no longer calculate rent by hand.** The daily job creates the charges for all three plans, and the app prorates mid-period move-ins.
 - **Assigning a room takes one drag.** The app checks the capacity and occupancy rules during the drag and previews the first charge.
 
