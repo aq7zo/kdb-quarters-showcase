@@ -11,48 +11,48 @@
 [![Vercel](https://img.shields.io/badge/Deploy-Vercel-000?logo=vercel)](https://vercel.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 
-### [Try the live demo →](https://kdb-quarters-demo.vercel.app/login/)
+### [Try the live demo](https://kdb-quarters-demo.vercel.app/login/)
 
 [The problem](#the-problem) · [The solution](#the-solution) · [The results](#the-results) · [Screenshots](#screenshots) · [Tech stack](#tech-stack)
 
 </div>
 
 > [!NOTE]
-> KDB Quarters is a **solo project** I built for my family's business, KDB Property Management. The production app and its source code are private. The [live demo](https://kdb-quarters-demo.vercel.app/login/) runs the same screens with made-up people and a fictional floor map, so you can sign in as a manager or an officer without an account. The [screenshots](#screenshots) below come from it too, apart from the sign-in screen, which is the production app's.
+> KDB Quarters is a **solo project** I built for my family's business, KDB Property Management. The production app and its source code are private. The [live demo](https://kdb-quarters-demo.vercel.app/login/) runs the same screens with made-up people and a fictional floor map. You can sign in to it as a manager or an officer without an account. The [screenshots](#screenshots) below come from the demo, except the sign-in screen, which comes from the production app.
 
 ## The problem
 
-KDB Property Management rents beds to Philippine National Police officers: 58 beds across two staff houses. Every stay and payment was tracked in a paper notebook, and payments were confirmed in a group chat.
+KDB Property Management rents 58 beds across two staff houses to Philippine National Police officers. Managers tracked every stay and payment in a paper notebook and confirmed payments in a Viber thread.
 
-- **Rent was worked out by hand.** Officers pay weekly, every half month or monthly, in advance, and anyone moving in mid-period owes a prorated amount. Each charge was calculated manually.
-- **No one had the full picture.** Finding a free bed, or knowing who was late, meant flipping through the notebook and scrolling the chat.
-- **Proof of payment was scattered.** GCash receipts were screenshots in a Viber thread, with nothing tying them to a charge.
+- **Managers calculated rent by hand.** Officers pay in advance, either weekly, every half month or monthly. An officer who moves in mid-period owes a prorated amount.
+- **No single place showed free beds or late payers.** To find either, managers paged through the notebook and scrolled through the thread.
+- **Receipts weren't linked to charges.** Officers sent GCash receipts to the thread as screenshots. Nothing recorded which charge a screenshot paid for.
 
 ## The solution
 
-A web app with two sides: one for the managers who run the houses and one for the officers who live there.
+KDB Quarters is a web app with two sides. Managers use one to run the houses, and the officers who live there use the other.
 
 **For managers**
 
-- **Dashboard:** beds filled, collected against expected for the current period, late occupants, receipts and sign-ups waiting, move-ins and move-outs in the next 14 days, and a six-month income chart you can click into.
-- **Room assignment:** drag an officer onto a free bed on an interactive floor map, or tap through a list on a phone. Capacity and occupancy rules are checked during the drag, the first charge is previewed before you confirm, and Undo puts everything back.
-- **Moves and switches:** drag a housed officer to another room, or onto another officer to swap rooms. Billing continues at the new room's rate.
-- **Payments:** review GCash receipts, confirm them or reject them with a reason, record cash payments, and browse the history by month.
-- **Late payers:** a Remind button with a ready-made message for Viber or SMS, plus dated notes on each occupant.
+- **Dashboard.** It shows beds filled, the amount collected against the amount expected for the current period, late payers, and the receipts and sign-ups waiting for a manager. It also lists the moves in the next 14 days and charts collections for the last six months. Clicking a month shows its breakdown.
+- **Room assignment.** A manager drags an officer onto a room with a free bed, or picks both from a list on a phone. The app checks capacity and occupancy rules during the drag and previews the first charge before the manager confirms. Undo reverses the assignment.
+- **Moves and switches.** A manager drags a housed officer to another room, or onto another officer to swap their rooms. Billing continues at the new room's rate.
+- **Payments.** Managers confirm GCash receipts or reject them with a reason. They also record cash payments and browse the history by month.
+- **Late payers.** The Remind button opens Viber or SMS with the message already written. Managers can also keep dated notes on each occupant.
 
 **For officers**
 
-- Google sign-in, a sign-up form, and a waiting screen until a manager approves them.
-- Their room, roommates and next payment at a glance, with a notice when something is overdue.
-- Pay a charge by uploading a GCash receipt, or mark it as paid in cash for a manager to confirm.
+- Officers sign in with Google and fill in a sign-up form. They see a waiting screen until a manager approves them.
+- The home screen shows their room, roommates and next payment, and says when a payment is overdue.
+- To pay a charge, officers upload a GCash receipt or mark it as paid in cash. A manager then confirms it.
 
-**Billing that runs itself.** Weekly, half-month and monthly plans are paid in advance. A move-in that isn't on the 1st or the 15th is prorated up to the next one. A scheduled job runs every day and issues the coming charges, so no one calculates rent by hand.
+**Automatic billing.** Officers pay for weekly, half-month and monthly plans in advance. If an officer moves in on any day other than the 1st or the 15th, the app prorates the first charge up to the next of those dates. A scheduled job creates the coming charges every day.
 
 ## The results
 
-- Replaced the notebook and the group chat with one production app that tracks rooms, stays and payments for **58 beds across 2 staff houses**.
-- **Ended manual rent calculation:** a daily scheduled job issues advance charges for weekly, half-month and monthly plans and prorates mid-period move-ins.
-- **Room assignment takes one drag** on the floor map, which checks capacity and occupancy rules as you drag and previews the first charge.
+- One production app replaced the notebook and the Viber thread. It tracks rooms, stays and payments for **58 beds across 2 staff houses**.
+- **Managers no longer calculate rent by hand.** The daily job creates the charges for all three plans, and the app prorates mid-period move-ins.
+- **Assigning a room takes one drag.** The app checks the capacity and occupancy rules during the drag and previews the first charge.
 
 ## Screenshots
 
@@ -62,13 +62,13 @@ A web app with two sides: one for the managers who run the houses and one for th
 
 ### Manager
 
-The manager screens are shown in dark mode. Light mode and "same as this device" are one tap away in Settings.
+These screenshots use dark mode. In Settings, managers can switch to light mode or match their device.
 
-**Dashboard.** Beds filled, collections for the cycle, late payers, what's waiting for confirmation, the floor map, payment status and announcements.
+**Dashboard.** It shows beds filled, collections for the cycle, late payers, payments waiting for confirmation, the floor map, payment status and announcements.
 
 <img src="docs/screenshots/desktop-dashboard-dark.png" alt="Manager dashboard in dark mode" width="100%">
 
-**Room assignment.** Officers waiting for a bed on the left; drag one onto a free bed in a room. On a wide screen the right column lists the moves coming up in the next 30 days, and shows the picked officer, the rooms that fit and the confirm step.
+**Room assignment.** Officers waiting for a bed are on the left. A manager drags one onto a room with a free bed. On a wide screen, the right column lists the moves in the next 30 days. When a manager picks an officer, it shows that officer, the rooms that fit and the confirm step.
 
 <img src="docs/screenshots/desktop-rooms.png" alt="Assign rooms" width="100%">
 
@@ -78,26 +78,26 @@ The manager screens are shown in dark mode. Light mode and "same as this device"
     <td width="50%"><b>Approvals</b> for new sign-ups and badge claims<br><br><img src="docs/screenshots/desktop-approvals.png" alt="Approvals"></td>
   </tr>
   <tr>
-    <td width="50%"><b>Payment confirmation</b>: check the GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/desktop-payment-confirmation.png" alt="Payment confirmation"></td>
+    <td width="50%"><b>Payment confirmation</b>, where managers check a GCash receipt, then confirm or reject it<br><br><img src="docs/screenshots/desktop-payment-confirmation.png" alt="Payment confirmation"></td>
     <td width="50%"><b>Payment history</b> by month<br><br><img src="docs/screenshots/desktop-payment-history.png" alt="Payment history"></td>
   </tr>
 </table>
 
-**Audit log.** Every change a manager made, to whom and when, searchable and filterable by month.
+**Audit log.** It lists every change a manager made, who it affected and when. Managers can search it and filter it by month.
 
 <img src="docs/screenshots/desktop-audit-log.png" alt="Audit log" width="100%">
 
-**Settings.** Your name, appearance (light, dark or system), the monthly rate, the reminder messages with a live preview, and who else can manage the house.
+**Settings.** Managers change their name, the appearance, the monthly rate and the reminder messages, which have a live preview. They also choose who else can manage the house.
 
 <img src="docs/screenshots/desktop-settings.png" alt="Settings" width="100%">
 
-**Light mode.** The same dashboard in light.
+**Light mode.** This is the same dashboard in light mode.
 
 <img src="docs/screenshots/desktop-dashboard-light.png" alt="Manager dashboard in light mode" width="100%">
 
 ### Manager on a phone
 
-The manager app works on a phone too: stacked cards, a Menu button for the sections, and a sheet for picking who gets a bed.
+On a phone, tables become stacked cards. A Menu button opens the other sections, and a sheet lists the officers waiting for a bed.
 
 <table>
   <tr>
@@ -109,7 +109,7 @@ The manager app works on a phone too: stacked cards, a Menu button for the secti
 
 ### Officer
 
-Built for the phone: the next payment with GCash or cash, the payment history, and their profile with room and stay details.
+The officer side is designed for phones. These screens show the next payment, the payment history, and the profile with room and stay details.
 
 <table>
   <tr>
@@ -128,10 +128,10 @@ Built for the phone: the next payment with GCash or cash, the payment history, a
 | Hosting | Vercel in Singapore (`sin1`, next to the database), with Vercel Cron for daily charges |
 | Tests | Vitest (business rules), pgTAP (row-level security), Playwright (UI), a scripted smoke test |
 
-**App.** Next.js handles both sides of the app. Manager and officer screens live in separate sections of the app, and every write goes through a server action that validates its input with Zod before it touches the database.
+**App.** Next.js runs both sides of the app, with manager and officer screens in separate sections. Every write goes through a server action, which validates its input with Zod before it writes to the database.
 
-**Data and auth.** Officers sign in with Google. Row-level security in Postgres means an officer can only ever read their own room, charges and receipts, however the request is made. Receipts and profile photos are kept in private storage buckets.
+**Data and auth.** Officers sign in with Google. Postgres row-level security limits each officer to reading their own room, charges and receipts, however the request is made. Receipts and profile photos are in private storage buckets.
 
-**Billing.** The billing rules are plain TypeScript functions with unit tests: plans, proration and charge status. A Vercel Cron job calls a protected route every midnight (Manila time) that creates the next charges.
+**Billing.** The rules for plans, proration and charge status are TypeScript functions with unit tests. Every midnight in Manila, a Vercel Cron job calls a protected route that creates the next charges.
 
-**Hosting.** The app and the database both run in Singapore, which keeps every request close to the users in the Philippines.
+**Hosting.** The app and the database both run in Singapore, close to the users in the Philippines.
